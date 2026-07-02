@@ -1,10 +1,10 @@
-# AIDA Backup Converter
+# Aida Backup Converter
 
-AIDA Backup Converter（简称 ABC）是一个本地 HTML 小工具，用来把 AI 对话备份转成更适合阅读、搜索和长期保存的离线 HTML。
+Aida Backup Converter（简称 ABC）是一个本地 HTML 小工具，用来把 AI 对话备份转成更适合阅读、搜索和长期保存的离线 HTML。
 
 它支持 Claude Chat、Claude Cowork、Claude Code、ChatGPT 和 Codex。整个转换过程都在你自己的浏览器里完成，不需要登录账号，不需要服务器，也不会把文件上传到网络。
 
-AIDA Backup Converter, or ABC, is a local HTML tool for turning AI conversation backups into reading-friendly offline archives.
+Aida Backup Converter, or ABC, is a local HTML tool for turning AI conversation backups into reading-friendly offline archives.
 
 It supports Claude Chat, Claude Cowork, Claude Code, ChatGPT, and Codex. All processing happens in your browser on the current device. No account, server, database, or network upload is required.
 
