@@ -1,0 +1,8 @@
+.DS_Store
+*.zip
+*.tar.gz
+*.json
+*.jsonl
+exports/
+backups/
+*备份*
